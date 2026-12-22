@@ -1,0 +1,3 @@
+Verified private disk SHA-256 fc4c697c8ce60cefe19100c90ce93fe478ca9e864e9f9560f2ab9b77fc749498
+E1M1 {'ms': 344, 'focus': 2, 'tic': 30, 'level': 1, 'hp': 100, 'armor': 0, 'ammo': 50, 'x': 69206016, 'y': -236978176, 'score': 0, 'calls': 160, 'frames': 0, 'cursor': 775}
+Ctrl ammo 50 -> 49, W dx=-3101 dy=7622980 (16.16), tic=99 PASS

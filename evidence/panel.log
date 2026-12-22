@@ -1,0 +1,10 @@
+PASS shortcuts, accelerators, dispatch, quotas and audio, 6 focus states x 256 bytes each
+PASS 50000 seeded sequential commands after initial minimize
+PASS 375000 z-order/mode snapshots x 23 action/target pairs = 8625000 transitions
+Mute and background vary by snapshot; not crossed exhaustively.
+Control: state 2, command 3, expected minimized (1), mutant closed (0)
+Original policy, changed rows: Emperor=None Splendida=Some(Mismatch { byte: 3, state: 2, actual: Transition { next: 0, event: false }, expected: Transition { next: 1, event: false } }) (None means no error)
+Changed policy, changed rows:
+P64F SysV: Emperor + Splendida OK, 8 states, 2048 transitions
+PASS unchanged list model caught semantic substitution: action 3 target 1: focus 0 expected 0, mode 0 expected 1
+field byte 1 got 0 expected 1

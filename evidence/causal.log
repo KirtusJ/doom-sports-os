@@ -1,0 +1,7 @@
+quota original rejects Emperor=None Splendida=Some(Mismatch { byte: 1, state: 2, actual: Transition { next: 0, event: false }, expected: Transition { next: 1, event: false } }) (None means no error)
+P64F SysV: Emperor + Splendida OK, 8 states, 2048 transitions
+pinfall original rejects Emperor=None Splendida=Some(Mismatch { byte: 5, state: 5, actual: Transition { next: 1, event: true }, expected: Transition { next: 2, event: true } }) (None means no error)
+P64F SysV: Emperor + Splendida OK, 8 states, 2048 transitions
+Doom tic delta, ammo left, one centered strike
+Released disk (68, 49, 10) four-byte alternate (0, 50, 9)
+PASS same C, loader, machine instructions, assets and input sequence

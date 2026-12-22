@@ -1,0 +1,162 @@
+{
+  "native_p64": [
+    2143408,
+    54448,
+    66,
+    "d7d81369ff0267173c7a38ae91c87a81aadecc273d6e7d6e51de47357fbf4858"
+  ],
+  "functions": [
+    2359152,
+    270192,
+    352,
+    "5eb37c458a37299a0568d7b304885a6bea5c73b3e48c6fa51760bb9f65196dd7"
+  ],
+  "row_accelerator": [
+    2143488,
+    54528,
+    2048,
+    "d09f1fd7844367eb56264e8d03957151eb8222c70e5b60467dc1db94ee3c33fe"
+  ],
+  "native_block": [
+    2145536,
+    56576,
+    60,
+    "b47904ccff3764c2cf9aee94b74c676b0fd283458b8edad86af98b7ceafe51e7"
+  ],
+  "row_channel": [
+    2145600,
+    56640,
+    2048,
+    "c8585be294d0febf08cc42fd88787975019218efdf227e12a9bbbc8440ffbca2"
+  ],
+  "row_credits": [
+    2147648,
+    58688,
+    2048,
+    "956d13f7c424ebae8700f728ae5aa6d34366f6f08b048ef5c75efc5c3fe794eb"
+  ],
+  "row_dispatch": [
+    2149696,
+    60736,
+    2048,
+    "cd07cbdf0039134d557293906e6efc15d0cf6aa7012d594afad4b474b62e0e30"
+  ],
+  "row_front": [
+    2151744,
+    62784,
+    2048,
+    "9ddfb014acb762b9a3f78f8d4bc64ad550758370763f9b558911cc08b4978d77"
+  ],
+  "row_may_raise": [
+    2153792,
+    64832,
+    2048,
+    "f7114d7221a71ed5fd996ee7b8b2ea6accaf23a551c8a351cd5ae2b10d3e18fd"
+  ],
+  "row_mode": [
+    2155840,
+    66880,
+    2048,
+    "b97069c1b8371b6ce582c63f479857f1743607f03f2d9b6a2ecd912dbc7c1567"
+  ],
+  "row_mute_key": [
+    2157888,
+    68928,
+    2048,
+    "f14f12105d226c592462dc339c596603c13cb140360db40587582a9850c87cab"
+  ],
+  "native_pass": [
+    2159936,
+    70976,
+    60,
+    "031eef06eda6944c8bac111a7fe0cb2504d58678eb24b34be3c62a7cdecbe772"
+  ],
+  "row_pinfall": [
+    2160000,
+    71040,
+    2048,
+    "8d72bde8a91668c4c350d9ff850ef7103a391fddd0bdf11f6568659c3a64c42b"
+  ],
+  "row_quota": [
+    2162048,
+    73088,
+    2048,
+    "1f944884debca5b957f698069f4fac8b667461aa3c433a117263bd7b505444bf"
+  ],
+  "row_raise": [
+    2164096,
+    75136,
+    2048,
+    "8279fff6b77f299efd587d9a7ce326fb29deb474e45dc9d0713a9ac9030939a3"
+  ],
+  "row_run": [
+    2166144,
+    77184,
+    2048,
+    "008c18fb4b46fac6bde6c0549852b1b993e8caef9157e99602a3aad05f10ba11"
+  ],
+  "native_same": [
+    2168192,
+    79232,
+    50,
+    "bb6e49d81b6a9ec22be7aeefc8c683d1b31ee6afdae6f338a40bb6def5e4a698"
+  ],
+  "row_shortcut": [
+    2168256,
+    79296,
+    2048,
+    "ebce9b9cc5e6720424fd39483896b61a271031df5e4947e4ff4c1fff7c45f76b"
+  ],
+  "row_shown": [
+    2170304,
+    81344,
+    2048,
+    "68a2ed1dec8132e37aff3411a0ae30e402668741d708d2b30d2a81ec9ee3951b"
+  ],
+  "native_switch": [
+    2172352,
+    83392,
+    57,
+    "39b5532a1d4ec5f6bfc3112b64ddf49d5efa4a170098ec34638d7982318cac97"
+  ],
+  "row_tenpin": [
+    2172416,
+    83456,
+    2048,
+    "b76cf695c96c20b09789448de2a3e65fdec88b819837ead52db497768ae6de22"
+  ],
+  "native_union": [
+    2174464,
+    85504,
+    53,
+    "c9e0ef80c5dc1b5c9e33868ee91e5ca1fa8aafaf3370adda2a38cae5d7d3bb53"
+  ],
+  "row_visible_rank": [
+    2174528,
+    85568,
+    2048,
+    "67f18612b2c902479f4583bf9271fa05948ee4f1e5a953ec10978bbc11d81094"
+  ],
+  "row_window": [
+    2176576,
+    87616,
+    2048,
+    "3c9bf38341ce00c2a50b1e8b530821b5917c7884de102e5c18a4994ebee128b6"
+  ],
+  "doom_wad": [
+    3094016,
+    1005056,
+    28795080
+  ],
+  "doom_wad_bytes": [
+    2359504,
+    270544,
+    4,
+    "96ff3a291673ee8739e2081155e166c1bad47335b0f49f8d887b25dd23cf94f5"
+  ],
+  "surface": 32059392,
+  "panel": 44646432,
+  "game_pixels": 70127040,
+  "display_serial": 32053312,
+  "disk_sha256": "032b0e0c7fddfd27bc79e3e300023edcac99f4711ab96b93f4879a7280e004da"
+}

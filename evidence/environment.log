@@ -1,0 +1,6 @@
+DOSP-01  2026-12-21  Linux x86-64
+QEMU 10.0.13 Debian TCG pc, SeaBIOS, single vCPU, 256 MiB, IDE, snapshot
+GCC 14.2.0-19, GNU ld 2.44, NASM 2.16.03
+rustc 1.100.1, CPython 3.12.16
+SDL2 offscreen, GL renderer llvmpipe LLVM 19.1.7
+No acceleration or physical display or sound fidelity assumption

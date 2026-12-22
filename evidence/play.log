@@ -1,0 +1,4 @@
+PASS native zoom, source agrees at 691200 game pixels, sequence 58 sample 1
+PASS native zoom, source agrees at 691200 game pixels, sequence 168 sample 2
+PASS changed pixels at engine resolution 48693 of 64000
+PASS menu RAM save 49, after another shot 48, slot zero restores 49

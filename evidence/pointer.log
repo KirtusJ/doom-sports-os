@@ -1,0 +1,5 @@
+PS/2 guest image 032b0e0c7fddfd27bc79e3e300023edcac99f4711ab96b93f4879a7280e004da
+PASS Clubhouse to Doom, mouse shot decreased ammo 50 -> 49
+PASS drag, minimize, Dock restore at moved position, close
+PASS green zoom and restore, application menu launch, minimized zoom preserved
+PASS Game menu mute, menu bar unmute, View landscape change and System launch

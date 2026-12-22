@@ -1,0 +1,5 @@
+OpenGL renderer llvmpipe (LLVM 19.1.7, 256 bits)
+RGBA texture channel widths [16, 16, 16, 16]
+Real guest frame sequence 2
+GL texture round trip matched 6291456 bytes, SHA-256 2f08afc1c9011eb49afbd680c8484ee5dfc2d6af7ec756963c45fa0e1829f7b0
+Channels outside the 8-bit expansion grid 1092758 of 3145728

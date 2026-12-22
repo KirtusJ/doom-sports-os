@@ -1,0 +1,61 @@
+                           Doom Generic 0.1
+Z_Init: Init zone memory allocation daemon. 
+zone memory: 2011010, 1000000 allocated for zone
+Using . for configuration and saves
+V_Init: allocate screens.
+M_LoadDefaults: Load system defaults.
+saving config in .default.cfg
+W_Init: Init WADfiles.
+ adding freedoom1.wad
+Using ./.savegame/ for savegames
+===========================================================================
+                           Freedoom: Phase 1
+===========================================================================
+ Doom Generic is free software, covered by the GNU General Public
+ License.  There is NO warranty; not even for MERCHANTABILITY or FITNESS
+ FOR A PARTICULAR PURPOSE. You are welcome to change and distribute
+ copies under certain conditions. See the source for more information.
+===========================================================================
+ WARNING: You are playing using one of the Freedoom IWAD
+ files, which might not work in this port. See this page
+ for more information on how to play using Freedoom:
+   http://www.chocolate-doom.org/wiki/index.php/Freedoom
+===========================================================================
+I_Init: Setting up machine state.
+M_Init: Init miscellaneous info.
+R_Init: Init DOOM refresh daemon - .......................................
+P_Init: Init Playloop state.
+S_Init: Setting up sound.
+D_CheckNetGame: Checking network game status.
+startskill 2  deathmatch: 0  startmap: 1  startepisode: 1
+player 1 of 1 (1 nodes)
+Emulating the behavior of the 'Ultimate Doom' executable.
+HU_Init: Setting up heads up display.
+ST_Init: Init status bar.
+title=Freedoom: Phase 1
+I_InitGraphics: framebuffer: x_res: 320, y_res: 200, x_virtual: 320, y_virtual: 200, bpp: 32
+I_InitGraphics: framebuffer: RGBA: 8888, red_off: 16, green_off: 8, blue_off: 0, transp_off: 24
+I_InitGraphics: DOOM screen size: w x h: 320 x 200
+I_InitGraphics: Auto-scaling factor: 1
+tic=10 map=0 HP=0 armor=0 ammo=0 x=0 y=0 frame=97d5211f sfx=0 music=1
+tic=12 map=0 HP=0 armor=0 ammo=0 x=0 y=0 frame=97d5211f sfx=0 music=1
+tic=37 map=1 HP=100 armor=0 ammo=50 x=-27262976 y=16777216 frame=5cbaa1fc sfx=0 music=2
+tic=39 map=1 HP=100 armor=0 ammo=50 x=-27262976 y=16777216 frame=c28fc7e4 sfx=0 music=2
+tic=41 map=1 HP=100 armor=0 ammo=50 x=-27262976 y=16777216 frame=c28fc7e4 sfx=0 music=2
+tic=56 map=1 HP=100 armor=0 ammo=49 x=-27262976 y=16777216 frame=9c9eb359 sfx=1 music=2
+tic=58 map=1 HP=100 armor=0 ammo=49 x=-27262976 y=16777216 frame=80a5920f sfx=2 music=2
+tic=60 map=1 HP=100 armor=0 ammo=49 x=-27262976 y=16777216 frame=80a5920f sfx=2 music=2
+tic=62 map=1 HP=100 armor=0 ammo=49 x=-27262976 y=16777216 frame=8245b833 sfx=3 music=2
+tic=64 map=1 HP=100 armor=0 ammo=49 x=-27262976 y=16777216 frame=4c06dfc5 sfx=3 music=2
+tic=66 map=1 HP=100 armor=0 ammo=49 x=-27262976 y=16777216 frame=f7159b64 sfx=3 music=2
+tic=68 map=1 HP=100 armor=0 ammo=49 x=-27262976 y=16777216 frame=f7159b64 sfx=3 music=2
+tic=70 map=1 HP=100 armor=0 ammo=49 x=-27262976 y=16777216 frame=5ad93ef6 sfx=3 music=2
+tic=72 map=1 HP=100 armor=0 ammo=49 x=-27262976 y=16777216 frame=5ad93ef6 sfx=3 music=2
+tic=80 map=1 HP=100 armor=0 ammo=49 x=-27262976 y=16777216 frame=e6a7168d sfx=3 music=2
+tic=82 map=1 HP=100 armor=0 ammo=49 x=-27262976 y=16777216 frame=14b07a03 sfx=3 music=2
+tic=84 map=1 HP=100 armor=0 ammo=49 x=-27262976 y=16777216 frame=14b07a03 sfx=3 music=2
+tic=99 map=1 HP=100 armor=0 ammo=48 x=-27262976 y=16777216 frame=fa34fee0 sfx=4 music=2
+tic=101 map=1 HP=100 armor=0 ammo=49 x=-27262976 y=16777216 frame=499ace95 sfx=4 music=2
+tic=111 map=1 HP=100 armor=0 ammo=49 x=-25108310 y=16777995 frame=62510d46 sfx=4 music=2
+tic=113 map=1 HP=100 armor=0 ammo=49 x=-24517400 y=16778206 frame=414a85d6 sfx=4 music=2
+Host smoke test passed

@@ -1,0 +1,15 @@
+audio: Could not create a backend for voice `ac97.pi'
+audio: Could not create a backend for voice `ac97.mc'
+audio: Could not create a backend for voice `ac97.pi'
+audio: Could not create a backend for voice `ac97.mc'
+audio: Could not create a backend for voice `ac97.pi'
+audio: Could not create a backend for voice `ac97.mc'
+audio: Could not create a backend for voice `ac97.pi'
+audio: Could not create a backend for voice `ac97.mc'
+VDKM
+AC97 48000 Hz stereo
+AC97 DMX voices active
+AC97 score MIDI
+probe done
+RMS at boot chord / pistol / strike / level / suspended / resumed: [503, 1817, 743, 855, 0, 858]
+PASS: AC97 PCM, effects and level score, foreground pause/resume on the probe image

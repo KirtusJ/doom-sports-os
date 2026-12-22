@@ -1,0 +1,2 @@
+qemu-system-x86_64: terminating on signal 15 from pid 885 (python3)
+Hardware probe: ['VDKM', '#000', '#010', '#030', '#060', '#090', '#120', '#150', '#180', '#210', '#240', '#270', '#290', '#300']

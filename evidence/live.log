@@ -1,0 +1,16 @@
+Image 032b0e0c7fddfd27bc79e3e300023edcac99f4711ab96b93f4879a7280e004da
+audio: Could not create a backend for voice `ac97.pi'
+audio: Could not create a backend for voice `ac97.mc'
+audio: Could not create a backend for voice `ac97.pi'
+audio: Could not create a backend for voice `ac97.mc'
+audio: Could not create a backend for voice `ac97.pi'
+audio: Could not create a backend for voice `ac97.mc'
+audio: Could not create a backend for voice `ac97.pi'
+audio: Could not create a backend for voice `ac97.mc'
+PASS no VGA adapter, DS64 PCI matches guest, PNG decoded exactly. RGBA levels [34372, 27419, 18069, 1] RGBA64LE SHA-256 2f08afc1c9011eb49afbd680c8484ee5dfc2d6af7ec756963c45fa0e1829f7b0
+PASS game ticks and input {'ms': 364, 'focus': 1, 'tic': 30, 'level': 1, 'hp': 100, 'armor': 0, 'ammo': 50, 'x': -27262976, 'y': 16777216, 'score': 0, 'calls': 76, 'frames': 0, 'cursor': 775} -> {'ms': 2364, 'focus': 2, 'tic': 89, 'level': 1, 'hp': 100, 'armor': 0, 'ammo': 49, 'x': -21545368, 'y': 16779237, 'score': 0, 'calls': 570, 'frames': 58, 'cursor': 775}
+PASS Barrel Bowl score 300 Doom remained at tic 117
+PASS resumed at tic 187 ammo stable 48
+PASS mute, channel, minimize, close, palette
+PASS AC97 capture 44100 Hz stereo, signed peak range -4735 4716
+PASS VGA fallback compared 786432 pixels with high bytes of RGB

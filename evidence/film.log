@@ -1,0 +1,117 @@
+VDKM
+DOSP boot64
+DS64 PCI 1024x768 RGBA16 LE
+RGBA16 sub-byte 16640 16641
+AC97 48000 Hz stereo
+                           Doom Generic 0.1
+Z_Init: Init zone memory allocation daemon. 
+zone memory: 2aeb3b0, 1000000 allocated for zone
+Using . for configuration and saves
+V_Init: allocate screens.
+M_LoadDefaults: Load system defaults.
+saving config in .default.cfg
+W_Init: Init WADfiles.
+ adding freedoom1.wad
+Using ./.savegame/ for savegames
+===========================================================================
+                           Freedoom: Phase 1
+===========================================================================
+ Doom Generic is free software, covered by the GNU General Public
+ License.  There is NO warranty; not even for MERCHANTABILITY or FITNESS
+ FOR A PARTICULAR PURPOSE. You are welcome to change and distribute
+ copies under certain conditions. See the source for more information.
+===========================================================================
+ WARNING: You are playing using one of the Freedoom IWAD
+ files, which might not work in this port. See this page
+ for more information on how to play using Freedoom:
+   http://www.chocolate-doom.org/wiki/index.php/Freedoom
+===========================================================================
+I_Init: Setting up machine state.
+M_Init: Init miscellaneous info.
+R_Init: Init DOOM refresh daemon - .......................................
+P_Init: Init Playloop state.
+S_Init: Setting up sound.
+D_CheckNetGame: Checking network game status.
+startskill 2  deathmatch: 0  startmap: 1  startepisode: 1
+player 1 of 1 (1 nodes)
+Emulating the behavior of the 'Ultimate Doom' executable.
+HU_Init: Setting up heads up display.
+ST_Init: Init status bar.
+AC97 score MIDI
+title=Freedoom: Phase 1
+I_InitGraphics: framebuffer: x_res: 320, y_res: 200, x_virtual: 320, y_virtual: 200, bpp: 32
+I_InitGraphics: framebuffer: RGBA: 8888, red_off: 16, green_off: 8, blue_off: 0, transp_off: 24
+I_InitGraphics: DOOM screen size: w x h: 320 x 200
+I_InitGraphics: Auto-scaling factor: 1
+AC97 score MIDI
+engine 1
+DESKTOP READY
+
+DSM ms=360 focus=1 tic=30 level=1 hp=100 armor=0 ammo=50 x=-27262976 y=16777216 score=0 calls=76 frames=0 cursor=775,546
+
+DSM ms=1360 focus=1 tic=30 level=1 hp=100 armor=0 ammo=50 x=-27262976 y=16777216 score=0 calls=327 frames=0 cursor=775,546
+
+DSM ms=2368 focus=1 tic=30 level=1 hp=100 armor=0 ammo=50 x=-27262976 y=16777216 score=0 calls=475 frames=0 cursor=314,407
+
+DSM ms=2632 focus=2 tic=30 level=1 hp=100 armor=0 ammo=50 x=-27262976 y=16777216 score=0 calls=577 frames=0 cursor=225,380
+
+DSM ms=3408 focus=2 tic=57 level=1 hp=100 armor=0 ammo=50 x=-27262976 y=16777216 score=0 calls=629 frames=16 cursor=410,134
+
+DSM ms=3560 focus=2 tic=60 level=1 hp=100 armor=0 ammo=50 x=-27262976 y=16777216 score=0 calls=707 frames=19 cursor=431,106
+
+DSM ms=4452 focus=2 tic=93 level=1 hp=100 armor=0 ammo=50 x=-27262976 y=16777216 score=0 calls=724 frames=35 cursor=548,192
+
+DSM ms=4988 focus=2 tic=110 level=1 hp=100 armor=0 ammo=50 x=-27262976 y=16777216 score=0 calls=810 frames=44 cursor=915,497
+
+DSM ms=5444 focus=2 tic=128 level=1 hp=100 armor=0 ammo=50 x=-27262976 y=16777216 score=0 calls=882 frames=60 cursor=915,497
+AC97 DMX voices active
+
+DSM ms=6444 focus=2 tic=163 level=1 hp=100 armor=0 ammo=49 x=-23144519 y=16778702 score=0 calls=1034 frames=95 cursor=915,497
+
+DSM ms=7444 focus=2 tic=198 level=1 hp=100 armor=0 ammo=49 x=-7713644 y=16784262 score=0 calls=1189 frames=130 cursor=915,497
+
+DSM ms=8444 focus=2 tic=233 level=1 hp=100 armor=0 ammo=49 x=-5871624 y=16784789 score=0 calls=1347 frames=164 cursor=915,497
+
+DSM ms=9444 focus=2 tic=268 level=1 hp=100 armor=0 ammo=49 x=7607336 y=16789627 score=0 calls=1510 frames=198 cursor=915,497
+
+DSM ms=10444 focus=2 tic=303 level=1 hp=100 armor=0 ammo=48 x=9800308 y=16790267 score=0 calls=1650 frames=233 cursor=915,497
+
+DSM ms=11444 focus=2 tic=338 level=1 hp=100 armor=0 ammo=47 x=9836250 y=16790267 score=0 calls=1821 frames=268 cursor=915,497
+
+DSM ms=11756 focus=2 tic=349 level=1 hp=100 armor=0 ammo=47 x=9836250 y=16790267 score=0 calls=1943 frames=278 cursor=915,497
+
+DSM ms=11916 focus=3 tic=354 level=1 hp=100 armor=0 ammo=47 x=9836250 y=16790267 score=0 calls=2045 frames=282 cursor=915,497
+
+DSM ms=12444 focus=3 tic=354 level=1 hp=100 armor=0 ammo=47 x=9836250 y=16790267 score=0 calls=2144 frames=299 cursor=915,497
+
+DSM ms=13444 focus=3 tic=354 level=1 hp=100 armor=0 ammo=47 x=9836250 y=16790267 score=10 calls=2346 frames=332 cursor=915,497
+
+DSM ms=14444 focus=3 tic=354 level=1 hp=100 armor=0 ammo=47 x=9836250 y=16790267 score=30 calls=2547 frames=366 cursor=915,497
+
+DSM ms=15444 focus=3 tic=354 level=1 hp=100 armor=0 ammo=47 x=9836250 y=16790267 score=30 calls=2747 frames=400 cursor=915,497
+
+DSM ms=16444 focus=3 tic=354 level=1 hp=100 armor=0 ammo=47 x=9836250 y=16790267 score=30 calls=2944 frames=433 cursor=915,497
+
+DSM ms=17444 focus=3 tic=354 level=1 hp=100 armor=0 ammo=47 x=9836250 y=16790267 score=60 calls=3154 frames=467 cursor=915,497
+
+DSM ms=18444 focus=3 tic=354 level=1 hp=100 armor=0 ammo=47 x=9836250 y=16790267 score=60 calls=3351 frames=501 cursor=915,497
+
+DSM ms=18616 focus=4 tic=354 level=1 hp=100 armor=0 ammo=47 x=9836250 y=16790267 score=60 calls=3449 frames=505 cursor=915,497
+
+DSM ms=19444 focus=4 tic=354 level=1 hp=100 armor=0 ammo=47 x=9836250 y=16790267 score=60 calls=3639 frames=505 cursor=915,497
+
+DSM ms=20060 focus=4 tic=354 level=1 hp=100 armor=0 ammo=47 x=9836250 y=16790267 score=60 calls=3814 frames=505 cursor=915,497
+
+DSM ms=20444 focus=4 tic=354 level=1 hp=100 armor=0 ammo=47 x=9836250 y=16790267 score=60 calls=3892 frames=505 cursor=915,497
+
+DSM ms=20740 focus=5 tic=354 level=1 hp=100 armor=0 ammo=47 x=9836250 y=16790267 score=60 calls=4025 frames=505 cursor=915,497
+
+DSM ms=21444 focus=5 tic=354 level=1 hp=100 armor=0 ammo=47 x=9836250 y=16790267 score=60 calls=4181 frames=505 cursor=915,497
+
+DSM ms=22444 focus=5 tic=354 level=1 hp=100 armor=0 ammo=47 x=9836250 y=16790267 score=60 calls=4408 frames=505 cursor=915,497
+
+DSM ms=22572 focus=1 tic=354 level=1 hp=100 armor=0 ammo=47 x=9836250 y=16790267 score=60 calls=4490 frames=505 cursor=915,497
+
+DSM ms=23444 focus=1 tic=354 level=1 hp=100 armor=0 ammo=47 x=9836250 y=16790267 score=60 calls=4687 frames=505 cursor=915,497
+
+DSM ms=24444 focus=1 tic=354 level=1 hp=100 armor=0 ammo=47 x=9836250 y=16790267 score=60 calls=4914 frames=505 cursor=915,497

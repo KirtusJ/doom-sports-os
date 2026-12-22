@@ -1,0 +1,9 @@
+/out/*
+!/out/map.json
+/receivers/.build/
+/doom/obj/
+/doom/engine.o
+__pycache__/
+*.wad
+*.img
+*.dsg
